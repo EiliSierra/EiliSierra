@@ -1,145 +1,81 @@
 # 👋 ¡Hola! Soy Eili Sierra
 
-### Educadora | Desarrolladora | Especialista en EdTech
+### EdTech Automation Specialist | AI-Powered Marketing & Outreach | Bilingual (EN/ES)
 
-Apasionada por la educación, la tecnología y la innovación. Trabajo en proyectos que transforman la manera en que los estudiantes aprenden ciencias a través del modelado computacional.
-
----
-
-## 📂 Mis Repositorios Organizados
-
-### 🎯 **ModelIt Brand & Marketing** (10 repositorios)
-Estrategias completas de marketing, marca y crecimiento para el proyecto ModelIt! - Una plataforma educativa que enseña pensamiento sistémico a estudiantes K-12.
-
-<table>
-<tr>
-<td width="50%">
-
-#### 📊 Estrategia Central
-- [**dissemination-plan**](https://github.com/EiliSierra/dissemination-plan) - Sistema de automatización con 796% ROI
-
-#### 🎨 Identidad de Marca
-- [**modelit-brand-identity**](https://github.com/EiliSierra/modelit-brand-identity) - Paquete completo de identidad visual
-
-#### 📚 Productos para Maestros
-- [**modelit-teacher-products**](https://github.com/EiliSierra/modelit-teacher-products) - 10 mini lecciones NGSS
-- [**modelit-teachers-pay-teachers**](https://github.com/EiliSierra/modelit-teachers-pay-teachers) - Generador AI de worksheets
-
-#### 🎓 Desarrollo Profesional
-- [**modelit-professional-development**](https://github.com/EiliSierra/modelit-professional-development) - Webinars y talleres
-
-</td>
-<td width="50%">
-
-#### 🎪 Conferencias y Eventos
-- [**modelit-conferences**](https://github.com/EiliSierra/modelit-conferences) - NSTA, CSTA, SITE, ISTELive
-
-#### 📝 Publicaciones
-- [**modelit-publications**](https://github.com/EiliSierra/modelit-publications) - Journals y plataformas educativas
-
-#### 👥 Comunidad
-- [**modelit-community**](https://github.com/EiliSierra/modelit-community) - Redes sociales e influencers
-
-#### 🏠 Homeschool
-- [**modelit-homeschool**](https://github.com/EiliSierra/modelit-homeschool) - HSLDA y partnerships
-
-#### 📈 Crecimiento
-- [**modelit-growth**](https://github.com/EiliSierra/modelit-growth) - Integración Google Classroom/Clever
-
-</td>
-</tr>
-</table>
-
-🔗 [**Ver todos los repos de Brand & Marketing**](https://github.com/EiliSierra?tab=repositories&q=topic%3Amodelit-brand-marketing)
+Construyo pipelines de automatización que conectan inteligencia artificial, CRM y marketing educativo para escalar el alcance de plataformas EdTech. Desde inteligencia de distritos escolares hasta generación de contenido con IA — diseño sistemas que hacen el trabajo de un equipo completo.
 
 ---
 
-### 📚 **Lessons ModelIt** (3 repositorios)
-Lecciones educativas completas, scripts de video y materiales de enseñanza para Cell Collective ModelIt!
+## 🎯 ModelIt! — Plataforma Educativa K-12
+
+Herramientas de marketing, ventas, contenido y marca para [ModelIt!](https://www.cellcollective.org) — plataforma de Discovery Collective que adapta modelado de grado de investigación en lecciones de ciencia para estudiantes K-12.
 
 | Repositorio | Descripción |
-|------------|-------------|
-| [**modelit-lessons**](https://github.com/EiliSierra/modelit-lessons) | 🎓 Lecciones completas alineadas con estándares K-12 |
-| [**Videos-Lesson-From-Plug-to-Steam**](https://github.com/EiliSierra/Videos-Lesson-From-Plug-to-Steam-How-Energy-Boils-Water) | 🎬 Scripts de video - 8vo grado Ciencias Físicas (PS3) |
-| [**modelit-videos**](https://github.com/EiliSierra/modelit-videos) | 🎥 Scripts de video bilingües (Inglés/Español) |
-
-🔗 [**Ver todos los repos de Lessons**](https://github.com/EiliSierra?tab=repositories&q=topic%3Amodelit-lessons)
+|-------------|-------------|
+| [**modelit-district-intel**](https://github.com/EiliSierra/modelit-district-intel) | Pipeline de inteligencia de distritos escolares — análisis LCAP, contactos, estrategias de entrada |
+| [**modelit-teacher-outreach**](https://github.com/EiliSierra/modelit-teacher-outreach) | Sistema de outreach a profesores — HubSpot, email automation, lead scoring |
+| [**dissemination-plan**](https://github.com/EiliSierra/dissemination-plan) | Plan maestro de diseminación — 8 sistemas de automatización |
+| [**modelit-brand-identity**](https://github.com/EiliSierra/modelit-brand-identity) | Identidad visual — paleta de colores, templates PowerPoint, assets |
+| [**modelit-teachers-pay-teachers**](https://github.com/EiliSierra/modelit-teachers-pay-teachers) | Generador AI de worksheets para TPT — GPT-5 Vision + PowerPoint automation |
+| [**modelit-lessons**](https://github.com/EiliSierra/modelit-lessons) | Lecciones educativas alineadas con NGSS para Cell Collective |
+| [**level2-kitchen-burn-simulation**](https://github.com/EiliSierra/level2-kitchen-burn-simulation) | QA testing — 48 combinaciones de parámetros para Micro Mayhem |
 
 ---
 
-### 💝 **Eili Personal** (2 repositorios)
-Proyectos personales y experimentos creativos
+## 📚 Educación
 
 | Repositorio | Descripción |
-|------------|-------------|
-| [**tarjeta-interactiva**](https://github.com/EiliSierra/tarjeta-interactiva) | 🎀 Invitación digital interactiva de 15 años - Diseño fucsia con animaciones |
-| [**desktop-tutorial**](https://github.com/EiliSierra/desktop-tutorial) | 📖 Tutorial de GitHub Desktop |
-
-🔗 [**Ver todos los repos personales**](https://github.com/EiliSierra?tab=repositories&q=topic%3Aeili-personal)
+|-------------|-------------|
+| [**spanish-courses-pipeline**](https://github.com/EiliSierra/spanish-courses-pipeline) | Pipeline automatizado para mejorar 155 cursos de español en Rise 360 |
+| [**hist2110-world-culture-diversity-2026**](https://github.com/EiliSierra/hist2110-world-culture-diversity-2026) | HIST 2110 — Knoxville College Fall 2026, materiales con OpenStax |
+| [**ConTexto**](https://github.com/EiliSierra/ConTexto) | Generador de recursos educativos contextualizados — matemática y física para Colombia y Venezuela |
 
 ---
 
-## 🛠️ Tecnologías que Uso
+## 🛠️ Lenguajes y Tecnologías
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
+
+## 🤖 IA y APIs
+
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude-191919?style=for-the-badge&logo=anthropic&logoColor=white)
+![Google Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
+![ElevenLabs](https://img.shields.io/badge/ElevenLabs-000000?style=for-the-badge&logo=elevenlabs&logoColor=white)
+
+## ⚙️ Herramientas y Plataformas
+
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Markdown](https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
+![HubSpot](https://img.shields.io/badge/HubSpot-FF7A59?style=for-the-badge&logo=hubspot&logoColor=white)
+![Canva](https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white)
+![FFmpeg](https://img.shields.io/badge/FFmpeg-007808?style=for-the-badge&logo=ffmpeg&logoColor=white)
+![WSL](https://img.shields.io/badge/WSL-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+
+## 📚 Educación y E-Learning
+
+![SCORM](https://img.shields.io/badge/SCORM-005A9C?style=for-the-badge&logoColor=white)
+![Rise 360](https://img.shields.io/badge/Rise_360-2D6CDF?style=for-the-badge&logoColor=white)
+![Remotion](https://img.shields.io/badge/Remotion-6C47FF?style=for-the-badge&logoColor=white)
 
 ---
 
-## 📊 Estadísticas de Proyectos
+## 📫 Contacto
 
-```
-📦 Total de Repositorios Públicos: 15
-🎯 ModelIt Brand & Marketing: 10
-📚 Lessons ModelIt: 3
-💝 Proyectos Personales: 2
-```
-
----
-
-## 🌟 Proyectos Destacados
-
-### Cell Collective ModelIt!
-Plataforma educativa que enseña **pensamiento sistémico** y **modelado computacional** a estudiantes K-12 usando modelos booleanos interactivos.
-
-**Impacto:**
-- 🎓 Alineado con estándares NGSS (Next Generation Science Standards)
-- 🧬 Enfocado en sistemas biológicos (sistema inmune, señalización celular)
-- 🎯 Diseñado para maestros sin experiencia en programación
-- 🌍 Contenido bilingüe (Inglés/Español)
-
----
-
-## 📫 Conecta Conmigo
-
-- 💼 **LinkedIn**: [Tu LinkedIn]
-- 🐦 **Twitter**: [Tu Twitter]
-- 📧 **Email**: [Tu Email]
-- 🌐 **Website**: [Tu Website]
-
----
-
-## 💡 Sobre Mí
-
-Soy educadora y desarrolladora apasionada por crear herramientas que hagan la educación científica más accesible y atractiva. Me especializo en:
-
-- 🎓 **EdTech**: Desarrollo de plataformas educativas
-- 🧬 **Modelado Científico**: Enseñanza de sistemas complejos a estudiantes K-12
-- 📊 **Marketing Educativo**: Estrategias de diseminación y adopción
-- 🎨 **Diseño Instruccional**: Creación de materiales educativos efectivos
-- 🌍 **Educación Bilingüe**: Contenido en inglés y español
+- 💼 **LinkedIn**: [Eili Sierra](https://www.linkedin.com/in/eili-sierra-356467242/)
 
 ---
 
 <div align="center">
 
-### ⭐ Si encuentras útil alguno de mis proyectos, no olvides darle una estrella!
-
-**Última actualización**: Noviembre 2025
+**Última actualización**: Marzo 2026
 
 </div>
